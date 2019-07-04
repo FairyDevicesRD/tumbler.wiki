@@ -1,5 +1,9 @@
 本レポジトリに関する補足情報です。
 
+### FAQ
+
+[FAQ](https://github.com/FairyDevicesRD/tumbler/wiki/FAQ)
+
 ### libtumbler 利用者向け情報
 
 [Bluetooth モジュール（BTM）の利用](https://github.com/FairyDevicesRD/tumbler/wiki/Bluetooth-%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%EF%BC%88BTM%EF%BC%89%E3%81%AE%E5%88%A9%E7%94%A8)
