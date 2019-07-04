@@ -1,8 +1,4 @@
-本レポジトリに関する補足情報です。FAQ に記載のないご質問につきましては、お気軽に issue にてご質問ください。
-
-### FAQ
-
-[FAQ](https://github.com/FairyDevicesRD/tumbler/wiki/FAQ)
+本レポジトリに関する補足情報です。[FAQ](https://github.com/FairyDevicesRD/tumbler/wiki/FAQ) に記載のないご質問につきましては、お気軽に issue にてご質問ください。
 
 ### libtumbler 利用者向け情報
 
