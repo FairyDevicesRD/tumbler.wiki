@@ -132,7 +132,9 @@ GPIO を High にする時間によって、短押し（short press）、二回�
 
 ### BTM の音声入出力概念図
 
+<p align="center">
 <img width="528" alt="SPK_SCHE_DIAG" src="https://user-images.githubusercontent.com/1153551/60656672-d2c03c80-9e8a-11e9-8b91-8c966ade268c.png">
+</p>
 
 BTM 周辺の音声入出力回路の概念図です（実際の回路図とは異なります）。
 
