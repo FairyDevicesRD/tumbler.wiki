@@ -2,7 +2,9 @@
 
 `GPIO30` を Low にするとスピーカーは有効になり、同 High にするとスピーカーは無効になります。これはスピーカー前段のスピーカー・アンプの有効・無効を切り替えることで実現されています。毎起動時に、起動スクリプトである `/etc/rc.local` 内で `GPIO30` を Low に変更しスピーカーを有効にしています。
 
-[参考情報](https://github.com/FairyDevicesRD/tumbler/wiki/Bluetooth-%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%EF%BC%88BTM%EF%BC%89%E3%81%AE%E5%88%A9%E7%94%A8#btm-%E3%81%AE%E9%9F%B3%E5%A3%B0%E5%85%A5%E5%87%BA%E5%8A%9B)
+###### 参考情報
+
+[スピーカー周辺回路の概念図](https://github.com/FairyDevicesRD/tumbler/wiki/Bluetooth-%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%EF%BC%88BTM%EF%BC%89%E3%81%AE%E5%88%A9%E7%94%A8#btm-%E3%81%AE%E9%9F%B3%E5%A3%B0%E5%85%A5%E5%87%BA%E5%8A%9B)
 
 ##### Q: 起動インジケータの点灯／消灯方法を教えてください
 
