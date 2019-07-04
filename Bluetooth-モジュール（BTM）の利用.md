@@ -44,6 +44,8 @@ BTM は libtumbler の関数を利用しても制御することができます�
 
 GPIO を High にする時間によって、短押し（short press）、二回押し（double press）、長押し（long press）、超長押し（vlong press）、超々長押し（vvlong press）の 5 種類が定義されています。下表のΔT典型値は libtumbler の実装で利用している実際の値です。
 
+<img width="272" alt="GPIO_H_L" src="https://user-images.githubusercontent.com/1153551/60644973-73563280-9e72-11e9-96ce-d3e869d580df.png">
+
 |方式|最小時間|最大時間|ΔT典型値|説明|
 |---|---|---|---|---|
 |短押し（short press)|150|500||300||
